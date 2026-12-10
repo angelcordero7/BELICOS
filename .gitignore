@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+*.sqlite3
+media/
+
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables privadas
+.env
+
+# macOS
+.DS_Store
+
+# Visual Studio Code
+.vscode/
